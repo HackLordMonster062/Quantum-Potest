@@ -9,9 +9,9 @@ _Quantum Potest_ is a video game inspired by Quantum Mechanics, with the goal of
 #### Particles:
 - **Photons**: Fly around and hold energy. They will generally vanish when hitting an object, except for specific reflective surfaces. When hitting a particle or the player, the energy will transfer to that particle and excite it.
 - **Spectron**: Can be used to open same-colored doors. A key can exist in a superposition of colors, in which case it needs to be collapsed into the correct color using the Polaroid device (more detail in the devices section). Flipping the spin inverts its colors along the color range (1-10).
-- **Emitters**: When relaxing from excitation, the emitter will shoot a photon in the direction it's facing. When in the horizontal spin state, the emitter can face one of the cardinal directions, and in the vertical state it can face up or down. It will keep its orientation until rotated by a rotating device or a spin-altering device.
-- **Massive Particle**: Big and heavy, creates a force field around it trapping smaller particles in a certain range. Once excited, the particle will temporarily release all trapped particles.
-- **Activator Particle**: Once excited, it will trigger nearby logical devices.
+- **Emitter**: When relaxing from excitation, the emitter will shoot a photon in the direction it's facing. When in the horizontal spin state, the emitter can face one of the cardinal directions, and in the vertical state it can face up or down. It will keep its orientation until rotated by a rotating device or a spin-altering device.
+- **Gravo**: Big and heavy, creates a force field around it trapping smaller particles in a certain range. Once excited, the particle will temporarily release all trapped particles.
+- **Catalyst**: Once excited, it will trigger nearby logical devices.
 
 #### Devices:
 - **Rails**: Can be used to move a specific device over a specific path forward and backward. The exact setup of the rail (path and attached device) is predetermined and cannot be altered.
