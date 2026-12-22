@@ -396,7 +396,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &39474869
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -1355,6 +1355,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Emitter Device
       objectReference: {fileID: 0}
+    - target: {fileID: 7922279664754373131, guid: 736694fddf3fd9741a53a44249ed2ea1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8112157672398867034, guid: 736694fddf3fd9741a53a44249ed2ea1, type: 3}
       propertyPath: trigger
       value: 
@@ -1585,6 +1589,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Gravo
       objectReference: {fileID: 0}
+    - target: {fileID: 3300840142957477681, guid: f200bc81186648741a35c68a6f0be010, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7919340282096265274, guid: f200bc81186648741a35c68a6f0be010, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1601,6 +1613,10 @@ PrefabInstance:
     - target: {fileID: 113558807591814682, guid: dc9475a5877287f47856932eb0dccee1, type: 3}
       propertyPath: m_Name
       value: Sliding Wall
+      objectReference: {fileID: 0}
+    - target: {fileID: 113558807591814682, guid: dc9475a5877287f47856932eb0dccee1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 805992158412242500, guid: dc9475a5877287f47856932eb0dccee1, type: 3}
       propertyPath: lowerBounds
@@ -1740,7 +1756,15 @@ PrefabInstance:
       propertyPath: m_Name
       value: MassiveParticle (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 3300840142957477681, guid: f200bc81186648741a35c68a6f0be010, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3932459865280771970, guid: f200bc81186648741a35c68a6f0be010, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7919340282096265274, guid: f200bc81186648741a35c68a6f0be010, type: 3}
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
@@ -1995,7 +2019,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &292556206
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2747,7 +2771,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &357962587
 Transform:
   m_ObjectHideFlags: 0
@@ -3048,6 +3072,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RailPoint (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7327832414964184103, guid: 8dbabdcba6f60624291aa7ad2a50c0c8, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8900978612033318097, guid: 8dbabdcba6f60624291aa7ad2a50c0c8, type: 3}
       propertyPath: m_LocalPosition.x
       value: -8
@@ -3110,7 +3138,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &411550091
 Transform:
   m_ObjectHideFlags: 0
@@ -3428,6 +3456,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Colored Door (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6312224402923510118, guid: ac58b6c650673e04f823179d4c2cf1d5, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3489,7 +3521,15 @@ PrefabInstance:
       propertyPath: m_Name
       value: MassiveParticle (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 3300840142957477681, guid: f200bc81186648741a35c68a6f0be010, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3932459865280771970, guid: f200bc81186648741a35c68a6f0be010, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7919340282096265274, guid: f200bc81186648741a35c68a6f0be010, type: 3}
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
@@ -3908,6 +3948,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Spectron (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 6556632404400085821, guid: 25516505757b7ba4b8b0ffb864485249, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3930,7 +3974,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &557674348
 Transform:
   m_ObjectHideFlags: 0
@@ -4317,7 +4361,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &582751301
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -5471,7 +5515,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &588395515
 Transform:
   m_ObjectHideFlags: 0
@@ -5600,7 +5644,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &606341516
 Transform:
   m_ObjectHideFlags: 0
@@ -7114,7 +7158,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &701859002
 Transform:
   m_ObjectHideFlags: 0
@@ -7386,7 +7430,15 @@ PrefabInstance:
       propertyPath: m_Name
       value: MassiveParticle (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 3300840142957477681, guid: f200bc81186648741a35c68a6f0be010, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3932459865280771970, guid: f200bc81186648741a35c68a6f0be010, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7919340282096265274, guid: f200bc81186648741a35c68a6f0be010, type: 3}
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
@@ -7909,7 +7961,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &831208901
 Transform:
   m_ObjectHideFlags: 0
@@ -8311,6 +8363,10 @@ PrefabInstance:
     - target: {fileID: 8038457938341790409, guid: 2fdd871a483e5c549b5c032418df0e3e, type: 3}
       propertyPath: m_Name
       value: Gravo interlock (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 8038457938341790409, guid: 2fdd871a483e5c549b5c032418df0e3e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8886,6 +8942,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Suspender Anchor
       objectReference: {fileID: 0}
+    - target: {fileID: 5559261914168068788, guid: 01ba726dfdec7304ca06add65d40bb8c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9046,7 +9106,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &976802424
 Transform:
   m_ObjectHideFlags: 0
@@ -9173,7 +9233,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1007856261
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9779,7 +9839,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1109770783
 Transform:
   m_ObjectHideFlags: 0
@@ -10749,6 +10809,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Door
       objectReference: {fileID: 0}
+    - target: {fileID: 7447377365331704017, guid: 4c62969819b3cda42bf27790ec4de8a2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10950,7 +11014,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1164806807
 Transform:
   m_ObjectHideFlags: 0
@@ -11082,7 +11146,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1189250567
 Transform:
   m_ObjectHideFlags: 0
@@ -11348,6 +11412,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: RailPoint
       objectReference: {fileID: 0}
+    - target: {fileID: 7327832414964184103, guid: 8dbabdcba6f60624291aa7ad2a50c0c8, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8900978612033318097, guid: 8dbabdcba6f60624291aa7ad2a50c0c8, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1
@@ -11410,7 +11478,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1258578058
 Transform:
   m_ObjectHideFlags: 0
@@ -11669,6 +11737,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sliding Wall
       objectReference: {fileID: 0}
+    - target: {fileID: 113558807591814682, guid: dc9475a5877287f47856932eb0dccee1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 805992158412242500, guid: dc9475a5877287f47856932eb0dccee1, type: 3}
       propertyPath: lowerBounds
       value: 
@@ -11749,6 +11821,10 @@ PrefabInstance:
     - target: {fileID: 1397188357699463579, guid: 22e8920702945f2409ae55659ce67bfe, type: 3}
       propertyPath: lowBound
       value: -75
+      objectReference: {fileID: 0}
+    - target: {fileID: 1397188357699463579, guid: 22e8920702945f2409ae55659ce67bfe, type: 3}
+      propertyPath: sensitivity
+      value: 0.2
       objectReference: {fileID: 0}
     - target: {fileID: 1606826472128972246, guid: 22e8920702945f2409ae55659ce67bfe, type: 3}
       propertyPath: m_LocalPosition.x
@@ -11891,6 +11967,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Emitter Device
       objectReference: {fileID: 0}
+    - target: {fileID: 7922279664754373131, guid: 736694fddf3fd9741a53a44249ed2ea1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8112157672398867034, guid: 736694fddf3fd9741a53a44249ed2ea1, type: 3}
       propertyPath: trigger
       value: 
@@ -12005,6 +12085,10 @@ PrefabInstance:
     - target: {fileID: 3973088353735709245, guid: 455a5f071ad579040b5f78e5417442f6, type: 3}
       propertyPath: m_Name
       value: Tunnelable Surface
+      objectReference: {fileID: 0}
+    - target: {fileID: 3973088353735709245, guid: 455a5f071ad579040b5f78e5417442f6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12160,7 +12244,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1364165283
 Transform:
   m_ObjectHideFlags: 0
@@ -12289,7 +12373,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &1383794400
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -13055,6 +13139,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Activator Anchor
       objectReference: {fileID: 0}
+    - target: {fileID: 345572893201010548, guid: 863b255535d54dd429fa531f7f2ba98d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5288563794852092520, guid: 863b255535d54dd429fa531f7f2ba98d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 106.5
@@ -13571,7 +13659,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1487109689
 Transform:
   m_ObjectHideFlags: 0
@@ -13993,7 +14081,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &1523397560
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -15553,7 +15641,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1617031776
 Transform:
   m_ObjectHideFlags: 0
@@ -15680,7 +15768,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!108 &1617485718
 Light:
   m_ObjectHideFlags: 0
@@ -15807,7 +15895,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1636980751
 Transform:
   m_ObjectHideFlags: 0
@@ -15977,6 +16065,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ColoredParticle
       objectReference: {fileID: 0}
+    - target: {fileID: 6556632404400085821, guid: 25516505757b7ba4b8b0ffb864485249, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16065,6 +16157,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Suspender Anchor
       objectReference: {fileID: 0}
+    - target: {fileID: 5559261914168068788, guid: 01ba726dfdec7304ca06add65d40bb8c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16087,7 +16183,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1703873798
 Transform:
   m_ObjectHideFlags: 0
@@ -16400,7 +16496,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1722182717
 Transform:
   m_ObjectHideFlags: 0
@@ -16841,6 +16937,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Emitter Device
       objectReference: {fileID: 0}
+    - target: {fileID: 7922279664754373131, guid: 736694fddf3fd9741a53a44249ed2ea1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8112157672398867034, guid: 736694fddf3fd9741a53a44249ed2ea1, type: 3}
       propertyPath: trigger
       value: 
@@ -17038,7 +17138,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &1794730015
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -19446,7 +19546,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &1851884969
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -20738,7 +20838,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &1856862431
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -21540,6 +21640,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Colored Door
       objectReference: {fileID: 0}
+    - target: {fileID: 6312224402923510118, guid: ac58b6c650673e04f823179d4c2cf1d5, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21562,7 +21666,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1874513233
 Transform:
   m_ObjectHideFlags: 0
@@ -21842,6 +21946,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7447377365331704017, guid: 4c62969819b3cda42bf27790ec4de8a2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -21925,6 +22033,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7447377365331704017, guid: 4c62969819b3cda42bf27790ec4de8a2, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7447377365331704017, guid: 4c62969819b3cda42bf27790ec4de8a2, type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -22090,7 +22202,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &1896288474
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -23859,6 +23971,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sliding Wall
       objectReference: {fileID: 0}
+    - target: {fileID: 113558807591814682, guid: dc9475a5877287f47856932eb0dccee1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 805992158412242500, guid: dc9475a5877287f47856932eb0dccee1, type: 3}
       propertyPath: lowerBounds
       value: 
@@ -24088,7 +24204,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!64 &2013005835
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -25155,6 +25271,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Spectron
       objectReference: {fileID: 0}
+    - target: {fileID: 6556632404400085821, guid: 25516505757b7ba4b8b0ffb864485249, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25171,6 +25291,10 @@ PrefabInstance:
     - target: {fileID: 4733374081693612797, guid: 7ad50001b444043468d3dcc6849e69ef, type: 3}
       propertyPath: m_Name
       value: Anchor
+      objectReference: {fileID: 0}
+    - target: {fileID: 4733374081693612797, guid: 7ad50001b444043468d3dcc6849e69ef, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6176458068256655357, guid: 7ad50001b444043468d3dcc6849e69ef, type: 3}
       propertyPath: m_LocalPosition.x
@@ -25411,7 +25535,7 @@ GameObject:
   m_Icon: {fileID: 4422084297763085224, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2104582034
 Transform:
   m_ObjectHideFlags: 0
@@ -25444,7 +25568,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2116267737
 Transform:
   m_ObjectHideFlags: 0
@@ -25569,7 +25693,7 @@ GameObject:
   m_Icon: {fileID: 7422848464349959988, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2120443918
 Transform:
   m_ObjectHideFlags: 0
@@ -26160,6 +26284,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sliding Wall
       objectReference: {fileID: 0}
+    - target: {fileID: 113558807591814682, guid: dc9475a5877287f47856932eb0dccee1, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 805992158412242500, guid: dc9475a5877287f47856932eb0dccee1, type: 3}
       propertyPath: lowerBounds
       value: 
@@ -26412,6 +26540,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tunnelable Surface
       objectReference: {fileID: 0}
+    - target: {fileID: 3973088353735709245, guid: 455a5f071ad579040b5f78e5417442f6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -26563,7 +26695,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!33 &7568623097841067288
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -26597,6 +26729,10 @@ PrefabInstance:
     - target: {fileID: 1794827272260350151, guid: 97fa898d8650a3b43a645af570ea950c, type: 3}
       propertyPath: m_Name
       value: Spinner (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1794827272260350151, guid: 97fa898d8650a3b43a645af570ea950c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1975433455203055398, guid: 97fa898d8650a3b43a645af570ea950c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -26694,6 +26830,10 @@ PrefabInstance:
     - target: {fileID: 8038457938341790409, guid: 2fdd871a483e5c549b5c032418df0e3e, type: 3}
       propertyPath: m_Name
       value: Gravo interlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8038457938341790409, guid: 2fdd871a483e5c549b5c032418df0e3e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

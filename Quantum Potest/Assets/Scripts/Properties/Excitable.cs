@@ -20,20 +20,28 @@ public class Excitable : MonoBehaviour {
 		mpb = new();
 	}
 
-	protected virtual void Update() {
+	protected virtual void Start() {
+		TickManager.instance.Subscribe(this);
+	}
+
+	protected virtual void OnDestroy() {
+		TickManager.instance.Unsubscribe(this);
+	}
+
+	public virtual void Tick(float dt) {
 		mpb.SetFloat("_Energy", Energy);
 
 		_renderer.SetPropertyBlock(mpb);
 
 		if (depleted) return;
 
-		UpdateEnergy();
+		UpdateEnergy(dt);
 	}
 
-	protected virtual void UpdateEnergy() {
-		_glowingTimer -= Time.deltaTime;
+	protected virtual void UpdateEnergy(float dt) {
+		_glowingTimer -= dt;
 
-		if (_glowingTimer < 0) {
+		if (_glowingTimer <= 0) {
 			Decay();
 			_glowingTimer = PhysicsManager.instance.RelaxtationTime;
 		}

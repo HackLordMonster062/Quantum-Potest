@@ -18,7 +18,7 @@ public class ActivatorParticle : Particle, ISerializableElement {
 		_excitations = new();
 	}
 
-	protected override void UpdateEnergy() {
+	protected override void UpdateEnergy(float dt) {
 		while (_excitations.Count > 0 && Time.time - _excitations.Peek().Item1 > PhysicsManager.instance.RelaxtationTime - .2f) {
 			_excitations.Dequeue();
 			Decay();
@@ -31,7 +31,7 @@ public class ActivatorParticle : Particle, ISerializableElement {
 		_excitations.Enqueue((Time.time, energy));
 		base.Excite(energy, invoke);
 
-		UpdateEnergy();
+		//UpdateEnergy(dt);
 
 		_anchor?.Activate(Energy);
 	}

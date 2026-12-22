@@ -1,7 +1,7 @@
 public class ActivatorParticleParent : Particle {
 	ActivatorParticleChild _activatorScript;
 
-	void Start() {
+	protected override void Start() {
 		_activatorScript = GetComponentInChildren<ActivatorParticleChild>();
 	}
 

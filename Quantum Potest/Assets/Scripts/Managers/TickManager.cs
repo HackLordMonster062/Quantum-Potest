@@ -6,20 +6,34 @@ using UnityEngine;
 public class TickManager : Singleton<TickManager> {
     [SerializeField] int tickRate;
 
+    public int Tick { get; private set; }
+
     List<Excitable> _excitables;
     List<Photon> _photons;
+    List<ITickable> _tickables;
 
-    float _startTime;
+    float _acc;
 
     protected override void Awake() {
         base.Awake();
 
         _excitables = new();
         _photons = new();
+        _tickables = new();
     }
 
-	private void Start() {
-        StartCoroutine(Tick());
+	private void FixedUpdate() {
+        _acc += Time.fixedDeltaTime;
+
+		while (_acc >= 1f / tickRate) {
+            Tick++;
+
+            TickGeneric(1f / tickRate);
+			TickExcitables(1f / tickRate);
+			TickPhotons(1f / tickRate);
+
+            _acc -= 1f / tickRate; 
+		}
 	}
 
 	void TickPhotons(float dt) {
@@ -28,12 +42,15 @@ public class TickManager : Singleton<TickManager> {
         }
     }
 
-    IEnumerator Tick() {
-        while (true) {
-            _startTime = Time.time;
-            yield return new WaitForSeconds(1f / tickRate);
+    void TickExcitables(float dt) {
+        foreach (Excitable excitable in _excitables) {
+            excitable.Tick(dt);
+        }
+    }
 
-            TickPhotons(Time.time - _startTime);
+    void TickGeneric(float dt) {
+        foreach (ITickable tickable in _tickables) {
+            tickable.Tick(dt);
         }
     }
 
@@ -51,5 +68,13 @@ public class TickManager : Singleton<TickManager> {
 
     public void Unsubscribe(Photon photon) {
         _photons.Remove(photon);
+    }
+
+    public void Subscribe(ITickable tickable) {
+        _tickables.Add(tickable);
+    }
+
+    public void Unsubscribe(ITickable tickable) {
+        _tickables.Remove(tickable);
     }
 }

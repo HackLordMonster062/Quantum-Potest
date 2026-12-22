@@ -32,10 +32,10 @@ public class Spectron : Particle, ISerializableElement {
 		}
 	}
 
-	protected override void Update() {
-		base.Update();
+	public override void Tick(float dt) {
+		base.Tick(dt);
 
-		UpdateColor();
+		UpdateColor(dt);
 
 		_checkingRadius = minRadius + radiusLeaps * Energy;
 
@@ -70,7 +70,7 @@ public class Spectron : Particle, ISerializableElement {
 		frequencies = filteredList;
 	}
 
-	private void UpdateColor() {
+	private void UpdateColor(float dt) {
 		if (_timer <= 0) {
 			_currColorIndex = (_currColorIndex + 1) % frequencies.Count;
 
@@ -79,7 +79,7 @@ public class Spectron : Particle, ISerializableElement {
 			_timer = VisualManager.instance.ColorSwitchTime;
 		}
 
-		_timer -= Time.deltaTime;
+		_timer -= dt;
 	}
 
 	private void SetColor(int frequency) {

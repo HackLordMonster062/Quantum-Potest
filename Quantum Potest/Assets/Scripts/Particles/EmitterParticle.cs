@@ -4,10 +4,6 @@ using UnityEngine;
 public class EmitterParticle : Particle, ISerializableElement {
 	[SerializeField] float shootingPointDistance;
 
-	protected override void Update() {
-		base.Update();
-	}
-
 	void ShootPhoton() {
         Vector3 shootingPoint = transform.position + transform.forward * shootingPointDistance;
 

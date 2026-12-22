@@ -1,13 +1,19 @@
 using System.Collections;
 using UnityEngine;
 
-public class PhotonShooter : Activatable, ISerializableElement {
+public class PhotonShooter : Activatable, ISerializableElement, ITickable {
     [SerializeField] float shootingPointDistance;
 	[SerializeField] bool isStream;
 	[SerializeField] float streamRate;
 
-	private void Start() {
-		if (isStream) StartCoroutine(PhotonStream());
+	float _timer;
+
+	void Start() {
+		TickManager.instance.Subscribe(this);
+	}
+
+	void OnDestroy() {
+		TickManager.instance.Unsubscribe(this);
 	}
 
 	public override void Activate(int _ = 0) {
@@ -16,9 +22,11 @@ public class PhotonShooter : Activatable, ISerializableElement {
 		Instantiate(PrefabManager.instance.Particles.Photon, shootingPoint, transform.rotation);
 	}
 
-	IEnumerator PhotonStream() {
-		while (true) {
-			yield return new WaitForSeconds(streamRate);
+	public void Tick(float dt) {
+		_timer -= dt;
+
+		if (_timer <= 0) {
+			_timer = streamRate;
 
 			Activate();
 		}
