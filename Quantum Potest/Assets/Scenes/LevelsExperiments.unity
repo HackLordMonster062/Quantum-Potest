@@ -7140,7 +7140,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f0670e368af1bb040b273073c2d778ce, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TickManager
-  tickRate: 30
+  tickRate: 50
 --- !u!1 &701859001
 GameObject:
   m_ObjectHideFlags: 0
